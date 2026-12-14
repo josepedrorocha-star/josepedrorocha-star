@@ -67,7 +67,7 @@ My name is José Pedro Rocha. I'm an architect and guitarist based in the Algarv
 <!-- PROJETOS:INICIO -->
 | Projeto · Project | Descrição · Description | Atualizado · Updated |
 |---|---|---|
-| [**sala-afinada**](https://github.com/josepedrorocha-star/sala-afinada) | — | 10 dez 2026 |
+| [**sala-afinada**](https://github.com/josepedrorocha-star/sala-afinada) | — | 14 dez 2026 |
 | [**pocket-master-web-ai**](https://github.com/josepedrorocha-star/pocket-master-web-ai)<br>[▶ Abrir · Open](https://josepedrorocha-star.github.io/pocket-master-web-ai/) | Editor, timbres Web com IA, IRs, afinador, bateria, looper e modo palco para a Sonicake Pocket Master (não oficial) | 4 dez 2026 |
 | [**gestao-cuidadoras-app**](https://github.com/josepedrorocha-star/gestao-cuidadoras-app) | — | 20 nov 2026 |
 | [**mapa-ferias-app**](https://github.com/josepedrorocha-star/mapa-ferias-app) | — | 20 nov 2026 |
