@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=3500&pause=1000&color=0E2A52&center=true&vCenter=true&width=600&lines=A+projetar+espa%C3%A7os+e+c%C3%B3digo;A+afinar+guitarras+e+algoritmos;Designing+spaces+and+code;Tuning+guitars+and+algorithms" alt="A projetar espaços e código | Designing spaces and code" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=3500&pause=1000&color=FF4D00&center=true&vCenter=true&width=600&lines=A+projetar+espa%C3%A7os+e+c%C3%B3digo;A+afinar+guitarras+e+algoritmos;Designing+spaces+and+code;Tuning+guitars+and+algorithms" alt="A projetar espaços e código | Designing spaces and code" />
 </p>
 
 <p align="center">
