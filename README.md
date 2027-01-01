@@ -70,6 +70,7 @@ My name is José Pedro Rocha. I'm an architect and guitarist based in the Algarv
 <!-- PROJETOS:INICIO -->
 | Projeto · Project | Descrição · Description | Atualizado · Updated |
 |---|---|---|
+| [**gestao-rendas**](https://github.com/josepedrorocha-star/gestao-rendas) | — | 31 dez 2026 |
 | [**gestao-cuidadoras-app**](https://github.com/josepedrorocha-star/gestao-cuidadoras-app) | — | 24 dez 2026 |
 | [**gestor-ativos-app**](https://github.com/josepedrorocha-star/gestor-ativos-app) | Gestor de Ativos - versao online (so codigo; dados no Firebase) | 21 dez 2026 |
 | [**sala-afinada**](https://github.com/josepedrorocha-star/sala-afinada) | — | 14 dez 2026 |
